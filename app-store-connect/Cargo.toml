@@ -16,7 +16,7 @@ base64 = "0.22.1"
 clap = { version = "4.5.45", features = ["derive"] }
 dirs = "5.0.1"
 env_logger = "0.11.8"
-jsonwebtoken = "9.3.1"
+jsonwebtoken = "10.0.0"
 log = "0.4.27"
 pem = "3.0.5"
 rand = "0.8.5"
